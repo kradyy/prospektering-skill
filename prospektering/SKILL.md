@@ -15,6 +15,10 @@ Fråga kort efter det som saknas, i ett och samma meddelande:
 - Ungefär hur stora (antal anställda)?
 - Vilken roll ska vi nå (till exempel vd, ekonomichef, IT-ansvarig)?
 - Hur många företag? Standard är 20.
+
+## Arbeta i omgångar om 10
+
+Ett svar räcker sällan till mer än runt tio företag innan gränsen för antal sökningar nås. Ta därför tio företag i taget. Visa dem, uppdatera CSV-filen och fråga om du ska fortsätta. Nästa omgång får inte innehålla dubbletter av tidigare rader.
 - Vad säljer du, i en mening? Det behövs för mejlutkasten.
 
 ## 2. Hitta företagen
@@ -51,7 +55,7 @@ Företag | Orgnr | Ort | Anställda | Webbplats | Kontaktperson | Roll | Mejl | 
 
 Skapa också en CSV-fil med samma kolumner som användaren kan ladda ner. Om Google Sheets är kopplat kan du erbjuda att lägga in raderna där.
 
-Avsluta med en sammanfattning: antal företag, antal kontaktpersoner, och hur många mejladresser som är hittade, gissade, allmänna och saknade.
+Avsluta varje omgång med en sammanfattning för alla rader hittills: antal företag, antal kontaktpersoner, och hur många mejladresser som är hittade, gissade, allmänna och saknade.
 
 ## 6. Mejlutkast
 
