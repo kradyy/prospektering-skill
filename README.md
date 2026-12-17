@@ -2,7 +2,7 @@
 
 En Claude-skill som hittar svenska B2B-leads: företag som passar din målgrupp, rätt kontaktperson från företagets egen webbplats och ett kort mejlutkast per företag. Varje uppgift får en källa, och varje mejladress märks som hittad, gissad, allmän eller saknas.
 
-Guide och testresultat (på svenska): https://chrisj.se/prospektering-med-ai
+Guide och testresultat (på svenska): https://chrisj.se/claude-skill-leads
 
 ## Installera
 
